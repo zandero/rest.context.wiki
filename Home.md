@@ -1,4 +1,6 @@
 # Request context example
+Following is a simple request context example (for illustration purposes only)
+
 ```java
 /**
  * Simple context ... relying on the fact that a session id is present or not
