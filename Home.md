@@ -14,7 +14,8 @@ public class MyRequestContext extends BaseRequestContext {
 	public TestRequestContext(HttpServletRequest servletRequest) {
 
 		super(servletRequest);
-
+  
+		// fill up session from request header
 		session = RequestUtils.getHeader(servletRequest, SESSION_HEADER);
 	}
 
